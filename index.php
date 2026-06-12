@@ -1447,6 +1447,10 @@
       .products-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
     }
   </style>
+
+  <!-- 100% privacy-first analytics -->
+<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+
 </head>
 <body>
 
